@@ -1,0 +1,6 @@
+<resources>
+    <color name="colorPrimary">#1877F2</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorText">#050505</color>
+    <color name="colorSecondary">#E4E6EB</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Light Theme -->
+    <style name="Theme.Hayatiai" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorText</item>
+
+        <!-- Background and surfaces -->
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSecondary</item>
+        <item name="colorOnSurface">@color/colorText</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+
+        <!-- Light icons on status bar -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+</resources>

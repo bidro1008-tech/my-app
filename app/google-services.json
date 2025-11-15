@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "317074903827",
+    "project_id": "hayatiai-c9f07b55",
+    "storage_bucket": "hayatiai-c9f07b55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317074903827:android:cac0b74af03d4fa49bc0e6",
+        "android_client_info": {
+          "package_name": "com.badro.hayatiai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "317074903827-67j3kq4tqas9gphpslo4vv6r5h6vmdt7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.badro.hayatiai",
+            "certificate_hash": "6fb8d54f49bae1441e24caab6cc125524bf80f3b"
+          }
+        },
+        {
+          "client_id": "317074903827-ka765ne5tnrbj74a7knq02fri8gtj9nu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTzjElqkS6dWQ_NaEpi_JOtJqAITiOHow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "317074903827-ka765ne5tnrbj74a7knq02fri8gtj9nu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
